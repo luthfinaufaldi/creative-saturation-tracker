@@ -1,0 +1,25 @@
+{
+  "name": "creative-saturation-tracker",
+  "version": "1.0.0",
+  "description": "Detects ad creative fatigue from rising frequency and falling CTR, with ROAS and cost-share filters.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "sample-data": "node scripts/generate-sample-data.mjs"
+  },
+  "dependencies": {
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
